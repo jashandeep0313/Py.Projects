@@ -1,0 +1,4 @@
+# No external dependencies required for the password generator.
+# Uses only Python standard library modules.
+
+python>=3.8
